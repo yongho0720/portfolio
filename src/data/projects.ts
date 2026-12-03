@@ -19,11 +19,12 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'sajuchaebi', number: '01', title: '사주채비', category: 'LIFESTYLE', status: '운영중',
-    headline: '사주를 기반으로 오늘의 운세와 음식·음악을 추천하는 라이프스타일 서비스',
-    description: '생년월일시를 입력하면 사주팔자를 분석해 일간·월간 운세, 오행 기반 음식 추천, 오늘의 음악을 제공합니다. Claude API로 운세 텍스트를 생성하고 토스페이먼츠로 멤버십 결제를 지원합니다.',
-    stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'Claude API', 'TossPayments'],
+    headline: '사주 유형에 맞는 책을 추천하고 오늘의 운세·음식·음악을 큐레이션하는 라이프스타일 앱',
+    description: '생년월일시를 입력하면 사주팔자를 분석해 지금 읽으면 좋은 책 세 권을 추천합니다. 매일 아침 오늘의 기운·음식·음악·명언 카드를 제공하고, 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 웹과 iOS 앱으로 서비스하며 출시 한 달 만에 490명이 가입했습니다. 인스타그램 유료 광고를 직접 기획·운용해 월 2,300+ 세션을 유입했습니다.',
+    stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'React Native', 'Expo', 'Claude API', 'TossPayments'],
     roles: ['기획', '개발', '배포'],
     url: 'https://sajuchaebi.com',
+    appStoreUrl: 'https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BC%EC%B1%84%EB%B9%84/id6818198343',
     image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 사주 입력과 일간 운세 화면',
     images: Array.from({ length: 6 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
   },
