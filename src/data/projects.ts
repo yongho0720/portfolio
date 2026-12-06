@@ -10,6 +10,7 @@ export interface Project {
   stack: string[]
   roles: string[]
   url?: string
+  demoAccount?: { email: string; password: string }
   appStoreUrl?: string
   image: string
   imageAlt: string
@@ -24,9 +25,10 @@ export const projects: Project[] = [
     stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'React Native', 'Expo', 'Claude API', 'TossPayments'],
     roles: ['기획', '개발', '배포'],
     url: 'https://sajuchaebi.com',
+    demoAccount: { email: 'demo@sajuchaebi.com', password: 'Demo1234!' },
     appStoreUrl: 'https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BC%EC%B1%84%EB%B9%84/id6818198343',
-    image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 사주 입력과 일간 운세 화면',
-    images: Array.from({ length: 6 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
+    image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 서비스 화면',
+    images: Array.from({ length: 7 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
   },
   {
     id: 'travelgo', number: '02', title: '여행고', category: 'TRAVEL', status: '운영중',
