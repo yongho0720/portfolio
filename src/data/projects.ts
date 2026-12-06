@@ -10,6 +10,7 @@ export interface Project {
   stack: string[]
   roles: string[]
   url?: string
+  urlLabel?: string
   demoAccount?: { email: string; password: string }
   appStoreUrl?: string
   image: string
@@ -20,13 +21,13 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'sajuchaebi', number: '01', title: '사주채비', category: 'LIFESTYLE', status: '운영중',
-    headline: '사주 유형에 맞는 책을 추천하고 오늘의 운세·음식·음악을 큐레이션하는 라이프스타일 앱',
-    description: '생년월일시를 입력하면 사주팔자를 분석해 지금 읽으면 좋은 책 세 권을 추천합니다. 매일 아침 오늘의 기운·음식·음악·명언 카드를 제공하고, 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 웹과 iOS 앱으로 서비스하며 출시 한 달 만에 490명이 가입했습니다. 오늘의 채비를 카카오 알림톡으로 자동 발송하고, 주간 운세 메일을 주 3회 분할 발송합니다. 인스타그램 띠별 콘텐츠(일간·주간·월간)를 스케줄러로 자동 생성·게시하며, 유료 광고를 직접 기획·운용해 월 2,300+ 세션을 유입했습니다.',
-    stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'React Native', 'Expo', 'Claude API', 'TossPayments'],
+    headline: '사주 유형에 맞는 책을 추천하고 오늘의 운세·음식·음악을 큐레이션하는 라이프스타일 서비스',
+    description: '생년월일시를 입력하면 사주팔자를 분석해 지금 읽으면 좋은 책 세 권을 추천합니다. 매일 아침 오늘의 기운·음식·음악·명언 카드를 제공하고, 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 웹 서비스 출시 한 달 만에 490명이 가입했습니다. 오늘의 채비를 카카오 알림톡으로 자동 발송하고, 주간 운세 메일을 주 3회 분할 발송합니다. 인스타그램 띠별 콘텐츠(일간·주간·월간)를 스케줄러로 자동 생성·게시하며, 유료 광고를 직접 기획·운용해 월 2,300+ 세션을 유입했습니다.',
+    stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'Claude API', 'TossPayments'],
     roles: ['기획', '개발', '배포'],
     url: 'https://sajuchaebi.com',
+    urlLabel: '웹사이트 방문',
     demoAccount: { email: 'demo@sajuchaebi.com', password: 'Demo1234!' },
-    appStoreUrl: 'https://apps.apple.com/kr/app/%EC%82%AC%EC%A3%BC%EC%B1%84%EB%B9%84/id6818198343',
     image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 서비스 화면',
     images: Array.from({ length: 7 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
   },

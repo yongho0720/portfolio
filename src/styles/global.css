@@ -210,8 +210,10 @@ section, footer { position: relative; }
 .gallery-slide { flex: 0 0 100%; min-width: 0; display: grid; place-items: center; padding: 24px 54px; scroll-snap-align: start; scroll-snap-stop: always; }
 .project-gallery .gallery-slide img { display: block; width: 100%; max-width: 280px; height: auto; aspect-ratio: 1179 / 2556; object-fit: contain; border-radius: 10px; box-shadow: 0 12px 30px #152a7214; transform: none; }
 .gallery-count { position: absolute; top: 14px; right: 14px; padding: 4px 10px; border-radius: 20px; background: #0b1524c9; color: white; font: 12px/1.6 ui-monospace, monospace; pointer-events: none; }
-.gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; display: grid; place-items: center; padding: 0 0 3px; border: 1px solid #d9e1eb; border-radius: 50%; background: white; color: #24344a; font-size: 29px; cursor: pointer; box-shadow: 0 3px 12px #152a7210; }
+.gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 1px solid #d9e1eb; border-radius: 50%; background: white; color: #24344a; cursor: pointer; box-shadow: 0 3px 12px #152a7210; }
+.gallery-arrow::before { content: ''; width: 8px; height: 8px; border-right: 2px solid currentColor; border-top: 2px solid currentColor; transform: translateX(-1px) rotate(45deg); }
 .gallery-arrow.previous { left: 10px; }
+.gallery-arrow.previous::before { transform: translateX(1px) rotate(-135deg); }
 .gallery-arrow.next { right: 10px; }
 .gallery-arrow:disabled { opacity: .25; cursor: default; }
 .gallery-arrow:focus-visible, .gallery-dots button:focus-visible { outline: 2px solid #256ccc; outline-offset: 3px; }

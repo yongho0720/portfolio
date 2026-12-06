@@ -12,7 +12,7 @@ export function ProjectSection({ project, reverse = false }: { project: Project;
       <dl className="project-meta"><div><dt>ROLE</dt><dd>{project.roles.join(' · ')}</dd></div></dl>
       <div className="badge-list">{project.stack.map(item => <TechBadge key={item}>{item}</TechBadge>)}</div>
       <div className="project-links">
-        {project.url && <a className="text-link" href={project.url} target="_blank" rel="noreferrer">{project.appStoreUrl ? '웹사이트 방문' : 'VISIT PROJECT'} <span>↗</span></a>}
+        {project.url && <a className="text-link" href={project.url} target="_blank" rel="noreferrer">{project.urlLabel ?? (project.appStoreUrl ? '웹사이트 방문' : 'VISIT PROJECT')} <span>↗</span></a>}
         {project.appStoreUrl && <a className="text-link" href={project.appStoreUrl} target="_blank" rel="noreferrer">App Store에서 보기 <span>↗</span></a>}
         {!project.url && !project.appStoreUrl && <span className="text-link disabled">CURRENTLY IN INTERNAL TEST</span>}
       </div>

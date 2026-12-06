@@ -34,8 +34,8 @@ export function ProjectGallery({ project }: { project: Project }) {
         </div>)}
       </div>
       <span className="gallery-count" aria-live="polite">{active + 1} / {images.length}</span>
-      <button className="gallery-arrow previous" type="button" aria-label="이전 이미지" disabled={active === 0} onClick={() => goTo(active - 1)}>‹</button>
-      <button className="gallery-arrow next" type="button" aria-label="다음 이미지" disabled={active === images.length - 1} onClick={() => goTo(active + 1)}>›</button>
+      <button className="gallery-arrow previous" type="button" aria-label="이전 이미지" disabled={active === 0} onClick={() => goTo(active - 1)} />
+      <button className="gallery-arrow next" type="button" aria-label="다음 이미지" disabled={active === images.length - 1} onClick={() => goTo(active + 1)} />
     </div>
     <figcaption className="gallery-caption">
       <div className="gallery-dots" aria-label="이미지 선택">{images.map((src, index) => <button key={src} type="button" aria-label={`${index + 1}번 이미지 보기`} aria-current={index === active ? 'true' : undefined} onClick={() => goTo(index)} />)}</div>
