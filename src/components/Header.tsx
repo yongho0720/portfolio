@@ -12,7 +12,6 @@ export function Header({ webProjects = false }: { webProjects?: boolean }) {
       <a href={`${base}web-projects/`} aria-current={webProjects ? 'page' : undefined} onClick={() => setOpen(false)}>WEB PROJECTS</a>
       <a href={`${aiPage}#ai-system`} onClick={() => setOpen(false)}>AI SYSTEM</a>
       <a href={`${aiPage}#workflow`} onClick={() => setOpen(false)}>WORKFLOW</a>
-      <a href={`${aiPage}#last-machine-app`} onClick={() => setOpen(false)}>LAST MACHINE</a>
       <a href={`${aiPage}#contact`} onClick={() => setOpen(false)}>BUILT BY</a>
     </nav>
   </header>
