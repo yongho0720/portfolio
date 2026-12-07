@@ -46,6 +46,7 @@ section, footer { position: relative; }
 .site-header nav { display: flex; gap: 32px; }
 .site-header nav a { color: var(--muted); font: 600 11px ui-monospace, monospace; letter-spacing: .1em; transition: color .2s; }
 .site-header nav a:hover, .site-header nav a:focus-visible { color: white; }
+.site-header nav a[aria-current="page"] { color: var(--blue-light); }
 .menu-button { display: none; border: 0; background: none; padding: 10px; }
 
 .hero { min-height: 100svh; padding: 150px max(32px, calc((100vw - var(--container)) / 2)) 90px; display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 48px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(circle at 77% 35%, rgba(45,111,220,.15), transparent 35%), var(--navy-900); }

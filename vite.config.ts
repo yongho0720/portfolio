@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { fileURLToPath } from 'node:url'
 
 function githubPagesBase() {
   if (process.env.VITE_BASE_PATH) return process.env.VITE_BASE_PATH
@@ -12,4 +13,12 @@ function githubPagesBase() {
 export default defineConfig(({ mode }) => ({
   plugins: [react()],
   base: mode === 'production' ? githubPagesBase() : '/',
+  build: {
+    rolldownOptions: {
+      input: {
+        ai: fileURLToPath(new URL('./index.html', import.meta.url)),
+        web: fileURLToPath(new URL('./web-projects/index.html', import.meta.url)),
+      },
+    },
+  },
 }))
