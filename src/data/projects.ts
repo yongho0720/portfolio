@@ -13,6 +13,7 @@ export interface Project {
   urlLabel?: string
   demoAccount?: { email: string; password: string }
   appStoreUrl?: string
+  instagramHandle?: string
   image: string
   imageAlt: string
   images?: string[]
@@ -27,6 +28,7 @@ export const projects: Project[] = [
     roles: ['기획', '개발', '배포'],
     url: 'https://sajuchaebi.com',
     urlLabel: '웹사이트 방문',
+    instagramHandle: 'sajuchaebi',
     demoAccount: { email: 'demo@sajuchaebi.com', password: 'Demo1234!' },
     image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 서비스 화면',
     images: Array.from({ length: 7 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),

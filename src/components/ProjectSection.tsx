@@ -14,7 +14,8 @@ export function ProjectSection({ project, reverse = false }: { project: Project;
       <div className="project-links">
         {project.url && <a className="text-link" href={project.url} target="_blank" rel="noreferrer">{project.urlLabel ?? (project.appStoreUrl ? '웹사이트 방문' : 'VISIT PROJECT')} <span>↗</span></a>}
         {project.appStoreUrl && <a className="text-link" href={project.appStoreUrl} target="_blank" rel="noreferrer">App Store에서 보기 <span>↗</span></a>}
-        {!project.url && !project.appStoreUrl && <span className="text-link disabled">CURRENTLY IN INTERNAL TEST</span>}
+        {project.instagramHandle && <a className="text-link" href={`https://www.instagram.com/${project.instagramHandle}/`} target="_blank" rel="noreferrer">인스타그램 @{project.instagramHandle} <span>↗</span></a>}
+        {!project.url && !project.appStoreUrl && !project.instagramHandle && <span className="text-link disabled">CURRENTLY IN INTERNAL TEST</span>}
       </div>
       {project.demoAccount && <dl className="project-meta" aria-label="데모 계정">
         <div>
