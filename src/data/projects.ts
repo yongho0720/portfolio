@@ -33,7 +33,7 @@ export const projects: Project[] = [
     urlLabel: '웹사이트 방문',
     instagramHandle: 'sajuchaebi',
     period: '2026.10 ~ 현재',
-    features: ['주간 운세 메일링', '데일리 알림톡 발송', '사주 정보에 따른 책 추천 알고리즘', '일간 운세를 반영한 채비 캘린더', '인스타그램 API를 활용한 댓글 이벤트 기능'],
+    features: ['주간 운세 메일링', '데일리 알림톡 발송', '사주 정보에 따른 책 추천 알고리즘', '일간 운세를 반영한 채비 캘린더', '인스타그램 API를 활용한 댓글 이벤트 기능', '인스타그램 게시물 자동 업로드'],
     demoAccount: { email: 'demo@sajuchaebi.com', password: 'Demo1234!' },
     image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 서비스 화면',
     images: Array.from({ length: 7 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
