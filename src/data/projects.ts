@@ -14,6 +14,9 @@ export interface Project {
   demoAccount?: { email: string; password: string }
   appStoreUrl?: string
   instagramHandle?: string
+  period?: string
+  achievements?: string[]
+  features?: string[]
   image: string
   imageAlt: string
   images?: string[]
@@ -23,12 +26,14 @@ export const projects: Project[] = [
   {
     id: 'sajuchaebi', number: '01', title: '사주채비', category: 'LIFESTYLE', status: '운영중',
     headline: '사주 유형에 맞는 책을 추천하고 오늘의 운세·음식·음악을 큐레이션하는 라이프스타일 서비스',
-    description: '생년월일시를 입력하면 사주팔자를 분석해 지금 읽으면 좋은 책 세 권을 추천합니다. 매일 아침 오늘의 기운·음식·음악·명언 카드를 제공하고, 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 웹 서비스 출시 한 달 만에 490명이 가입했습니다. 오늘의 채비를 카카오 알림톡으로 자동 발송하고, 주간 운세 메일을 주 3회 분할 발송합니다. 인스타그램 띠별 콘텐츠(일간·주간·월간)를 스케줄러로 자동 생성·게시하며, 유료 광고를 직접 기획·운용해 월 2,300+ 세션을 유입했습니다.',
+    description: '생년월일시를 입력하면 사주팔자를 분석해 지금 읽으면 좋은 책 세 권을 추천합니다. 매일 아침 오늘의 기운·음식·음악·명언 카드를 제공하고, 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 2026년 11월 출시 후 현재 700명이 가입했으며, 인스타그램 팔로워 1,300명을 보유하고 있습니다. 오늘의 채비를 카카오 알림톡으로 자동 발송하고, 주간 운세 메일을 주 3회 분할 발송합니다. 인스타그램 띠별 콘텐츠(일간·주간·월간)를 스케줄러로 자동 생성·게시하며, 유료 광고를 직접 기획·운용해 월 2,300+ 세션을 유입했습니다.',
     stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'Claude API', 'TossPayments'],
     roles: ['기획', '개발', '배포'],
     url: 'https://sajuchaebi.com',
     urlLabel: '웹사이트 방문',
     instagramHandle: 'sajuchaebi',
+    period: '2026.10 ~ 현재',
+    features: ['주간 운세 메일링', '데일리 알림톡 발송', '사주 정보에 따른 책 추천 알고리즘', '일간 운세를 반영한 채비 캘린더', '인스타그램 API를 활용한 댓글 이벤트 기능'],
     demoAccount: { email: 'demo@sajuchaebi.com', password: 'Demo1234!' },
     image: 'assets/projects/sajuchaebi/1.png', imageAlt: '사주채비 서비스 화면',
     images: Array.from({ length: 7 }, (_, i) => `assets/projects/sajuchaebi/${i + 1}.png`),
@@ -39,6 +44,8 @@ export const projects: Project[] = [
     description: '목적지, 날짜, 인원, 동행 유형을 자연어로 입력하면 AI가 파싱해 상세 여행 일정을 생성합니다. 일정 편집·공유, 공개 여행 탐색 기능을 갖추고 있으며, 지도와 연동해 동선을 시각화합니다.',
     stack: ['Laravel', 'React', 'TypeScript', 'TanStack Query', 'Zustand', 'Tailwind CSS', 'AWS Lightsail', 'Claude API'],
     roles: ['기획', '개발', '배포'],
+    period: '2026.07 ~ 2026.08',
+    achievements: ['앱스토어 런칭'],
     url: 'https://travelgo.vibeholic.app',
     appStoreUrl: 'https://apps.apple.com/kr/app/%EC%97%AC%ED%96%89%EA%B3%A0/id6809114486',
     image: 'assets/projects/travelgo/1.png', imageAlt: '여행고 여행 일정 입력과 플랜 편집 화면',
@@ -48,6 +55,7 @@ export const projects: Project[] = [
     id: 'vibeholic', number: '03', title: '바이브홀릭', category: 'EDU', status: '베타 운영중',
     headline: '아이디어를 실행 가능한 바이브코딩 로드맵으로 바꾸는 코칭 서비스',
     description: '개발 경험이 없는 초심자가 바이브코딩으로 자신의 제품을 완성하도록 돕습니다. 사용자의 아이디어를 AI가 분석해 리소스 확인, 개발환경 추천, 구현 기능 리스트, 작업 프롬프트까지 한 흐름으로 설계합니다.',
+    period: '2026.05 ~ 2026.06',
     stack: ['Laravel', 'React', 'MySQL', 'AWS Lightsail', 'Claude API'], roles: ['기획', '개발', '커리큘럼 설계'],
     url: 'https://vibeholic.app', image: 'assets/projects/vibeholic.png', imageAlt: '바이브홀릭 아이디어 입력과 프로젝트 대시보드 화면',
   },
@@ -55,6 +63,7 @@ export const projects: Project[] = [
     id: 'movaco', number: '04', title: '모바코', category: 'EDU', status: '운영중',
     headline: 'AI 튜터와 함께 배우는 바이브코딩 학습 서비스',
     description: '모바코는 모두의 바이브코딩을 의미하는 학습 서비스입니다. 바이브홀릭이 실제 서비스를 만드는 데 초점을 둔다면, 모바코는 기초부터 앱 제작·배포까지 단계별 학습에 중점을 둡니다. 토큰활용 최적화를 위해 기본 커리큘럼은 DB화하고, 실시간 질문에 AI 튜터가 대응하도록 설계했습니다.',
+    period: '2026.05 ~ 2026.06',
     stack: ['PHP', 'Nginx', 'AWS Lightsail'], roles: ['기획', '개발', '배포', '학습 흐름 설계'],
     url: 'https://movaco.my', image: 'assets/projects/movaco.png', imageAlt: '모바코 로그인, 학습 대시보드와 강의 화면',
   },

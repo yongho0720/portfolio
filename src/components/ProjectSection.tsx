@@ -9,7 +9,12 @@ export function ProjectSection({ project, reverse = false }: { project: Project;
       <h3>{project.title}{project.subtitle && <small>{project.subtitle}</small>}</h3>
       <p className="project-headline">{project.headline}</p>
       <p className="project-description">{project.description}</p>
-      <dl className="project-meta"><div><dt>ROLE</dt><dd>{project.roles.join(' · ')}</dd></div></dl>
+      <dl className="project-meta">
+        {project.period && <div><dt>PERIOD</dt><dd>{project.period}</dd></div>}
+        {project.achievements && <div><dt>실적</dt>{project.achievements.map(a => <dd key={a}>{a}</dd>)}</div>}
+        {project.features && <div><dt>주요 기능</dt>{project.features.map(f => <dd key={f}>{f}</dd>)}</div>}
+        <div><dt>ROLE</dt><dd>{project.roles.join(' · ')}</dd></div>
+      </dl>
       <div className="badge-list">{project.stack.map(item => <TechBadge key={item}>{item}</TechBadge>)}</div>
       <div className="project-links">
         {project.url && <a className="text-link" href={project.url} target="_blank" rel="noreferrer">{project.urlLabel ?? (project.appStoreUrl ? '웹사이트 방문' : 'VISIT PROJECT')} <span>↗</span></a>}
