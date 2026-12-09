@@ -22,13 +22,11 @@ export function ProjectSection({ project, reverse = false }: { project: Project;
         {project.instagramHandle && <a className="text-link" href={`https://www.instagram.com/${project.instagramHandle}/`} target="_blank" rel="noreferrer">인스타그램 @{project.instagramHandle} <span>↗</span></a>}
         {!project.url && !project.appStoreUrl && !project.instagramHandle && <span className="text-link disabled">CURRENTLY IN INTERNAL TEST</span>}
       </div>
-      {project.demoAccount && <dl className="project-meta" aria-label="데모 계정">
-        <div>
-          <dt>데모 계정</dt>
-          <dd>이메일 <code>{project.demoAccount.email}</code></dd>
-          <dd>비밀번호 <code>{project.demoAccount.password}</code></dd>
-        </div>
-      </dl>}
+      {project.demoAccount && <div className="test-account">
+        <p className="test-account-label">테스트 계정</p>
+        <p><span>이메일</span><code>{project.demoAccount.email}</code></p>
+        <p><span>비밀번호</span><code>{project.demoAccount.password}</code></p>
+      </div>}
     </div>
     {project.images ? <ProjectGallery project={project} /> : <figure className="project-image reveal">
       <img src={`${import.meta.env.BASE_URL}${project.image}`} alt={project.imageAlt} loading="lazy" />
