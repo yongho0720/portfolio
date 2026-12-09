@@ -28,7 +28,7 @@ export const projects: Project[] = [
     headline: '사주 유형에 맞는 책을 추천하고 오늘의 운세·음식·음악을 큐레이션하는 운세 서비스',
     description: '생년월일시로 사주팔자를 분석해 맞춤 도서 3권을 추천하고, 매일 아침 오늘의 기운·음식·음악·명언 카드를 큐레이션합니다. 월간 운세와 오행·십성 차트로 사주 풀이를 시각화합니다. 2026년 11월 출시 이후 700명이 가입했으며, 인스타그램 팔로워 1,300명을 보유하고 있습니다.',
     stack: ['Laravel', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'PHP 8.3', 'Claude API', 'TossPayments'],
-    roles: ['기획', '개발', '배포'],
+    roles: ['기획', '개발', '배포', '마케팅', '그로스해킹'],
     url: 'https://sajuchaebi.com',
     urlLabel: '웹사이트 방문',
     instagramHandle: 'sajuchaebi',
