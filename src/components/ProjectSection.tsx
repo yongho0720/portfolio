@@ -10,7 +10,7 @@ export function ProjectSection({ project, reverse = false }: { project: Project;
       <p className="project-headline">{project.headline}</p>
       <p className="project-description">{project.description}</p>
       {project.features && <div className="feature-list">
-        <p className="feature-list-label">주요 기능</p>
+        <p className="feature-list-label">그로스해킹 전략</p>
         <ul>{project.features.map(f => <li key={f}>{f}</li>)}</ul>
       </div>}
       <dl className="project-meta">
